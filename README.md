@@ -1,4 +1,115 @@
-# Getting Started with Create React App
+# UPKRAFT Dashboard
+
+A modern, responsive React dashboard for the UPKRAFT tutoring platform. This application provides a comprehensive interface for piano tutors to manage their students, courses, and performance metrics.
+
+## Features
+
+### 🎹 Tutor Dashboard
+- **Profile Management**: Professional tutor profile with stats (students, courses, rewards)
+- **Student Overview**: Total active students with CSAT scores
+- **Course Performance**: Visual performance metrics with circular progress charts
+- **Assignment Tracking**: Assignment completion rates monitoring
+
+### 📊 Analytics & Metrics
+- **Performance Charts**: Overall course and student performance visualization
+- **Feedback System**: Pending feedback tracking with actionable buttons
+- **Statistics Cards**: Key metrics display with purple-themed numbers
+
+### 📅 Schedule Management
+- **Upcoming Lessons**: Comprehensive lessons table with date, time, course, and student details
+- **Calendar Integration**: Easy-to-read lesson scheduling
+
+### 💰 Referral Program
+- **Refer & Earn**: Dedicated referral section with rewards information
+- **Visual Elements**: Engaging graphics and call-to-action buttons
+
+### 🎨 Design Features
+- **Responsive Design**: Fully responsive across desktop, tablet, and mobile devices
+- **Modern UI**: Clean, professional interface with gradient backgrounds
+- **Purple Theme**: Consistent purple (#6B3CE0) color scheme for numbers and metrics
+- **Component-Based Architecture**: Modular React components for maintainability
+
+## Tech Stack
+
+- **Frontend**: React 19.1.1
+- **Styling**: CSS3 with Flexbox and Grid
+- **Icons**: Emoji-based icons for better compatibility
+- **Build Tool**: Create React App
+- **Testing**: React Testing Library
+
+## Components Structure
+
+```
+src/
+├── components/
+│   ├── Dashboard.js          # Main dashboard container
+│   ├── Sidebar.js           # Navigation sidebar
+│   ├── Header.js            # Top header with search and user info
+│   ├── MainContent.js       # Main content area
+│   ├── ProfileCard.js       # Tutor profile card
+│   ├── StatsCards.js        # Statistics display cards
+│   ├── UpcomingLessons.js   # Lessons table
+│   ├── PerformanceCharts.js # Performance visualization
+│   ├── ReferEarn.js         # Referral program section
+│   └── FeedbackComponent.js # Feedback pending section
+└── App.js                   # Main application component
+```
+
+## Installation & Setup
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/Rahulkr0527/Upkrfat.git
+   cd Upkrfat
+   ```
+
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
+
+3. **Start the development server**
+   ```bash
+   npm start
+   ```
+
+4. **Open your browser**
+   Navigate to `http://localhost:3000` to view the application
+
+## Building for Production
+
+```bash
+npm run build
+```
+
+This creates a `build` folder with optimized production files.
+
+## Responsive Design
+
+The dashboard is fully responsive with breakpoints:
+- **Desktop**: 1200px and above
+- **Tablet**: 768px to 1199px  
+- **Mobile**: Below 768px
+
+## Customization
+
+### Colors
+The main purple theme color can be changed by updating the CSS custom property:
+```css
+:root {
+  --primary-purple: #6B3CE0;
+}
+```
+
+### Images
+Replace emoji placeholders with actual images by:
+1. Adding image files to the `public` folder
+2. Updating component image sources
+3. Maintaining the existing CSS styling
+
+---
+
+## Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
