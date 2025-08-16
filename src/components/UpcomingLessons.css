@@ -1,0 +1,146 @@
+.upcoming-lessons {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e9ecef;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.lessons-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.lessons-header h2 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #212529;
+}
+
+.view-all-btn {
+  background: none;
+  border: none;
+  color: #6B3CE0;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.view-all-btn:hover {
+  color: #5A2FB8;
+}
+
+.lessons-table {
+  flex: 1;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.table-header {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.5fr 2fr;
+  gap: 16px;
+  padding: 12px 0;
+  border-bottom: 1px solid #e9ecef;
+  margin-bottom: 12px;
+}
+
+.header-cell {
+  font-size: 12px;
+  font-weight: 600;
+  color: #6c757d;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.table-body {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.table-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.5fr 2fr;
+  gap: 16px;
+  padding: 12px 0;
+  border-bottom: 1px solid #f8f9fa;
+  transition: background-color 0.2s ease;
+}
+
+.table-row:hover {
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  margin: 0 -12px;
+  padding: 12px 12px;
+}
+
+.cell {
+  font-size: 14px;
+  color: #212529;
+  display: flex;
+  align-items: center;
+}
+
+.date-cell {
+  font-weight: 500;
+  color: #6B3CE0;
+}
+
+.time-cell {
+  color: #6c757d;
+}
+
+.course-cell {
+  font-weight: 500;
+}
+
+.student-cell {
+  color: #6c757d;
+}
+
+@media (max-width: 768px) {
+  .upcoming-lessons {
+    height: auto;
+    margin-bottom: 20px;
+  }
+  
+  .table-header,
+  .table-row {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  
+  .table-row {
+    padding: 16px 0;
+    border-bottom: 2px solid #f8f9fa;
+  }
+  
+  .cell {
+    padding: 4px 0;
+  }
+  
+  .header-cell {
+    display: none;
+  }
+  
+  .cell:before {
+    content: attr(data-label) ': ';
+    font-weight: 600;
+    color: #6c757d;
+    margin-right: 8px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .table-header,
+  .table-row {
+    grid-template-columns: 0.8fr 1fr 1.2fr 1.5fr;
+  }
+}

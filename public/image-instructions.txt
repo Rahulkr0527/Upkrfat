@@ -1,0 +1,16 @@
+<!-- Instructions for adding the girl image -->
+<!-- 
+To complete the setup:
+1. Find a professional girl/woman image for Sherry Wolf (piano tutor)
+2. Save it as "sherry-girl.jpg" in the public folder: C:\Users\HP\Desktop\assignment\project\public\
+3. The image should be a headshot/portrait style, preferably square aspect ratio
+4. Recommended size: 200x200 pixels or larger for good quality
+5. The image will be automatically cropped to a circle with golden background
+
+Current path expected: /sherry-girl.jpg
+-->
+
+To add Sherry Wolf's profile image:
+1. Save a professional girl/woman photo as "sherry-girl.jpg" 
+2. Place it in: C:\Users\HP\Desktop\assignment\project\public\
+3. The CSS will automatically style it as a circular profile picture
